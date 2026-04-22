@@ -20,7 +20,7 @@ public class Main {
     static class MyHandler implements HttpHandler {
         @Override
         public void handle(HttpExchange exchange) throws IOException {
-            String response = "This is running successfully";
+            String response = "API updated successfully";
             exchange.sendResponseHeaders(200, response.length());
 
             OutputStream os = exchange.getResponseBody();
